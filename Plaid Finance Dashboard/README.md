@@ -2,7 +2,7 @@
 
 A full-stack personal finance application that uses Plaid's sandbox to display account balances, transactions, and spending summaries.
 
-[Open demo](https://plaid-finance-dashboard.vercel.app/) · [Backend source](./Backend/index.js) · [Frontend source](./Frontend/src)
+[Backend source](./Backend/index.js) · [Frontend source](./Frontend/src)
 
 ## Features
 
@@ -25,11 +25,11 @@ React / Vite → Express API → Plaid sandbox
 | Backend | Node.js, Express |
 | Database | PostgreSQL on Neon |
 | Integration | Plaid API in sandbox mode |
-| Hosting | Vercel frontend, Render backend |
+| Previous hosting | Vercel frontend, Render backend (no longer hosted) |
 
-## Try the sandbox
+## Sandbox development
 
-The demo uses test banking data. Depending on the selected Plaid flow, use the following sandbox values:
+The application is not currently hosted. For local development, it uses test banking data. Depending on the selected Plaid flow, use the following sandbox values:
 
 | Field | Test value |
 | --- | --- |

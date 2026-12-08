@@ -28,9 +28,9 @@ A full-stack finance application built around Plaid's sandbox API, with account 
 
 **Node.js · Express · PostgreSQL · React · Vite · Plaid API**
 
-[Project overview](./Plaid%20Finance%20Dashboard/README.md) · [Demo](https://plaid-finance-dashboard.vercel.app/) · [Backend source](./Plaid%20Finance%20Dashboard/Backend/index.js)
+[Project overview](./Plaid%20Finance%20Dashboard/README.md) · [Backend source](./Plaid%20Finance%20Dashboard/Backend/index.js)
 
-*Environment: Plaid sandbox with test banking data.*
+*Status: source available; previously hosted demo is offline. Uses Plaid sandbox test data.*
 
 ### [Rate My Co-op](./Rate%20My%20Co-Op%20%28Python%20and%20SQL%29)
 
