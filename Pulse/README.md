@@ -2,7 +2,9 @@
 
 Pulse is a local full-stack prototype for finding Hacker News stories whose attention is accelerating and inspecting the evidence behind each signal.
 
-**[Full source and local setup](https://github.com/anyasolanki/Pulse)**
+**[Open the interactive demo](https://pulse-attention-radar.vercel.app) · [Full source and local setup](https://github.com/anyasolanki/Pulse)**
+
+The public demo runs on Vercel Hobby and uses a labeled, frozen snapshot from September 8, 2026: 102 stories, interactive investigations, charts, detector explanations, and original observations. It works without a local backend. Live collection, predictions, and watchlists remain local-app features.
 
 ## What I built
 
@@ -51,7 +53,7 @@ The full application, ingestion services, database schemas, and deployment confi
 
 The project's recorded local verification includes event-time/raw-history comparisons, duplicate replay checks, and savepoint restoration. Earlier frontend verification recorded a passing production build and working investigation routes. These are development checks, not production availability or scale benchmarks.
 
-Pulse samples a bounded set of Hacker News stories. Detector thresholds are provisional heuristics; they do not establish predictive accuracy or internet-wide trend detection. Prediction outcomes refer to future inclusion in Pulse's own HN detector rankings. Identity is browser-local, with no accounts or cross-device sync. Reddit collection remains gated pending approval; cross-source topic matching and public deployment are not implemented.
+Pulse samples a bounded set of Hacker News stories. Detector thresholds are provisional heuristics; they do not establish predictive accuracy or internet-wide trend detection. Prediction outcomes refer to future inclusion in Pulse's own HN detector rankings. Identity is browser-local, with no accounts or cross-device sync. Reddit collection remains gated pending approval; cross-source topic matching and a public live backend are not implemented.
 
 ## Resume bullets
 

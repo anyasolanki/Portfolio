@@ -14,9 +14,9 @@ A local full-stack prototype that tracks Hacker News attention and explains why 
 
 **Python · Kafka · Flink · ClickHouse · PostgreSQL · FastAPI · React · TypeScript · Docker**
 
-[Overview & runnable code sample](./Pulse/README.md) · [Full repository](https://github.com/anyasolanki/Pulse)
+[Live snapshot demo](https://pulse-attention-radar.vercel.app) · [Overview & runnable code sample](./Pulse/README.md) · [Full repository](https://github.com/anyasolanki/Pulse)
 
-*Status: local prototype. The portfolio sample includes 31 passing analytics tests; public deployment is not yet available.*
+*Status: public snapshot demo on Vercel Hobby; the live collection stack runs locally. The portfolio code sample includes 31 passing analytics tests.*
 
 ### [Plaid Finance Dashboard](./Plaid%20Finance%20Dashboard/README.md)
 
