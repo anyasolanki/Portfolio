@@ -1,33 +1,47 @@
-### Plaid Finance Dashboard (Plaid sandbox · Node/Express · Postgres · React)
-- A full-stack personal finance dashboard that connects to Plaid’s sandbox, stores account + transaction data in Postgres, and visualizes balances, spending insights, budgets, and charts in a clean modern UI.
-- Live demo: https://plaid-finance-dashboard.vercel.app/
-- Backend: Node/Express on Render
-- Database: Neon Postgres
-- Plaid environment: Sandbox
-- Fake Credentials:
-  - Phone Number: 415-555-0011
-  - Code: 123456
-  - username: user_good
-  - password: pass_good
- 
-### Features
-- Plaid Link Integration
-  - Connect a sandbox bank account and securely exchange tokens via your backend.
-- Accounts Overview
-  - View account balances, subtypes, and availability.
-- Transaction History
-  - Full transaction table populated directly from Plaid’s /transactions endpoint.
-- Spending & Budget Summary
-  - Auto-generated summaries for the last 30 days + category-level budget estimates.
-- Analytics & Charts
-  - Monthly spending line chart + category pie chart with Plaid’s finance categories.
-- Clean Dashboard UI
-  - Centered cards, gradient background, polished modern layout.
+# Plaid Finance Dashboard
 
-### Tech Stack
-- Layer	Technologies
-  - Frontend	React, Vite, CSS
-  - Backend	Node.js, Express
-  - Database	Postgres (Neon)
-  - Integrations	Plaid API (sandbox)
-  - Deployment	Render (backend), Netlify/Vercel (frontend)
+A full-stack personal finance application that uses Plaid's sandbox to display account balances, transactions, and spending summaries.
+
+[Open demo](https://plaid-finance-dashboard.vercel.app/) · [Backend source](./Backend/index.js) · [Frontend source](./Frontend/src)
+
+## Features
+
+- Connect a sandbox bank account through Plaid Link.
+- Exchange the public token through an Express backend and persist linked-item records in PostgreSQL.
+- Retrieve account balances and transaction history from Plaid.
+- Explore spending charts, category summaries, and budget estimates in React.
+
+## Architecture
+
+```text
+React / Vite → Express API → Plaid sandbox
+                   ↕
+               PostgreSQL
+```
+
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React, Vite, CSS |
+| Backend | Node.js, Express |
+| Database | PostgreSQL on Neon |
+| Integration | Plaid API in sandbox mode |
+| Hosting | Vercel frontend, Render backend |
+
+## Try the sandbox
+
+The demo uses test banking data. Depending on the selected Plaid flow, use the following sandbox values:
+
+| Field | Test value |
+| --- | --- |
+| Username | `user_good` |
+| Password | `pass_good` |
+| Phone number | `415-555-0011` |
+| Verification code | `123456` |
+
+## Code guide
+
+- [`Backend/index.js`](./Backend/index.js): API routes, Plaid integration, and database operations.
+- [`Backend/migrate.js`](./Backend/migrate.js): user and linked-item database schema.
+- [`Frontend/src/components`](./Frontend/src/components): account tables, Plaid Link, charts, and summaries.
+
+This is a sandbox portfolio project; it is not presented as a production banking application.
