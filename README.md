@@ -1,11 +1,11 @@
-# Project README Template
+# Portfolio
 
-### Pulse — Real-Time Attention Detection (Python · Kafka · Flink · ClickHouse)
-- Built a streaming data pipeline that collects Hacker News observations, preserves raw history, and computes event-time analytics.
-- Detects accelerating story attention with explainable growth comparisons, data-quality checks, and supporting evidence.
-- Project overview: [Pulse](./Pulse/README.md)
-- Source code and setup: [anyasolanki/Pulse](https://github.com/anyasolanki/Pulse)
-- Status: in development; Hacker News pipeline and detector implemented, API and frontend planned.
+### Pulse — Streaming Attention Analytics (Python · Kafka · Flink · ClickHouse · FastAPI · React)
+- Built a streaming Hacker News pipeline with event-time aggregation, persistent raw history, and explainable detection of accelerating attention.
+- Developed a local Radar dashboard and investigation views with growth charts, supporting observations, and data-quality checks.
+- Added PostgreSQL-backed predictions with confidence and outcome tracking, plus a browser-local watchlist.
+- [Project overview and runnable detector sample](./Pulse/README.md) · [Full source and setup](https://github.com/anyasolanki/Pulse)
+- Status: working local prototype; public deployment and cross-source matching are future work.
 
 ### Plaid Finance Dashboard (Plaid sandbox · Node/Express · Postgres · React)
 - A full-stack personal finance dashboard that connects to Plaid’s sandbox, stores account + transaction data in Postgres, and visualizes balances, spending insights, budgets, and charts in a clean modern UI.
